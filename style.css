@@ -3,7 +3,7 @@ body {
     justify-content: center;
     align-items: center;
     height: 100vh;
-    background-color: #35080f;
+    background-color: #508346;
     margin: 0;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
@@ -24,7 +24,7 @@ body {
     text-align: center;
     transition: transform 0.8s;
     transform-style: preserve-3d;
-    box-shadow: 0 4px 8px rgba(252, 249, 249, 0.1);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     border-radius: 15px;
 }
 
@@ -51,8 +51,8 @@ body {
 /* Tampilan Depan */
 .card-front {
     background-color: #fff;
-    color: #ff0000;
-    border: 2px solid #ffcdd2;
+    color: #94c456;
+    border: 2px solid #88ce5a;
 }
 
 .icon {
@@ -64,13 +64,13 @@ body {
 .hint {
     margin-top: 20px;
     font-size: 14px;
-    color: #a87474;
+    color: #74a878;
     font-style: italic;
 }
 
 /* Tampilan Belakang */
 .card-back {
-    background: linear-gradient(135deg, #bb0006 0%, #ffffff 100%);
+    background: linear-gradient(135deg, #609243 0%, #ffffff 100%);
     color: white;
     transform: rotateY(180deg); /* Memutar sisi belakang agar siap dibalik */
     box-shadow: inset 0 0 20px rgba(0,0,0,0.1);
